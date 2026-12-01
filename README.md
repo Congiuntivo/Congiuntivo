@@ -14,7 +14,12 @@ backends, agentic systems and evaluation tooling.
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### Recent
+### Currently building
+
+- 🃏 **congAI** *(WIP)*  
+  Rust engine and self-play AI for Conga, the Uruguayan card game. [repo](https://github.com/Congiuntivo/congAI)
+
+### Research
 
 - 🎓 **MSc thesis (DTU CARP, 2026)**  
   natural-language interface to a mobile-sensing study-protocol authoring platform. [Multi-agent LLM pipeline](https://github.com/Congiuntivo/cams-nli-engine) + [MCP server](https://github.com/Congiuntivo/cams-authoring-server) + [Qdrant knowledge base](https://github.com/Congiuntivo/cams-kb).
