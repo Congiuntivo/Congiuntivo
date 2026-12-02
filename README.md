@@ -17,7 +17,7 @@ backends, agentic systems and evaluation tooling.
 ### Currently building
 
 - 🃏 **congAI** *(WIP)*  
-  Rust engine and self-play AI for Conga, the Uruguayan card game. [repo](https://github.com/Congiuntivo/congAI)
+  Rust engine and AI for Conga, the Uruguayan card game. [repo](https://github.com/Congiuntivo/congAI) · [play](https://congiuntivo.github.io/congAI/)
 
 ### Research
 
