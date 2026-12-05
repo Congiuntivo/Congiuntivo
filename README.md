@@ -14,10 +14,12 @@ backends, agentic systems and evaluation tooling.
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### Currently building
+### Side projects
 
 - 🃏 **congAI** *(WIP)*  
   Rust engine and AI for Conga, the Uruguayan card game. [repo](https://github.com/Congiuntivo/congAI) · [play](https://congiuntivo.github.io/congAI/)
+- 💾 **dupsize**  
+  Rust CLI that measures what a Déjà Dup backup would actually contain and keeps junk dirs out of it with restic marker files. [repo](https://github.com/Congiuntivo/dupsize) · [crates.io](https://crates.io/crates/dupsize)
 
 ### Research
 
